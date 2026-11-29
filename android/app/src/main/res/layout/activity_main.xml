@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Net Dost — Package Advisor"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Chaar sawal, aur aap ke istemal ke hisab se sab se sasta sahi package."
+            android:textSize="14sp" />
+
+        <!-- Q1: network -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="1. Aap ka network kaun sa hai?" />
+
+        <Spinner
+            android:id="@+id/spinnerNetwork"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <!-- Q2: monthly data -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="2. Aap mahine mein takreeban kitna data (GB) istemal karte hain?" />
+
+        <EditText
+            android:id="@+id/editDataGb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Misal: 20"
+            android:inputType="numberDecimal" />
+
+        <!-- Q3: monthly call minutes -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="3. Aap mahine mein takreeban kitne minutes call karte hain?" />
+
+        <EditText
+            android:id="@+id/editMinutes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Misal: 1000"
+            android:inputType="number" />
+
+        <!-- Q4: monthly budget -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="4. Aap ka mahine ka budget kitna hai? (Rs — khaali chhor dein to koi limit nahi)" />
+
+        <EditText
+            android:id="@+id/editBudget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Misal: 2000"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/buttonRecommend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Sab se sasta bundle batao" />
+
+        <TextView
+            android:id="@+id/textResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/buttonReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:enabled="false"
+            android:text="Is bundle ka expiry reminder lagao" />
+
+    </LinearLayout>
+</ScrollView>
